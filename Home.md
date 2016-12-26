@@ -1,6 +1,7 @@
 **Welcome to the I2CMatrix wiki!** 
 
 This is my first project, designed to gain an understanding of the LogiPi FPGA development board for the raspberry Pi.  The LogiPi board 'piggy backs' on the Raspberry Pi, connecting directly to the Pi GPIO header.
+![](https://github.com/JasonMur/I2CMatrix/blob/master/LogiPionPi.png)
 
 See the video demo [here](https://github.com/JasonMur/I2CMatrix/raw/master/I2CMatrix.webm)
 
