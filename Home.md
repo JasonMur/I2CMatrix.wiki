@@ -29,4 +29,4 @@ Logic Ananlyser = [Arduino Sump Compatible logic analyser](https://github.com/gi
 
 8x8 LED Matrix [from Adafruit](https://www.adafruit.com/products/455?gclid=CK2ZpsWkktECFZSIswod97YP4Q)
 
-MAX7219 [IC](https://www.maximintegrated.com/en/datasheet/index.mvp/id/1339)
+MAX7219 [IC](https://www.maximintegrated.com/en/products/power/display-power-control/MAX7219.html)
