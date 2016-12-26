@@ -9,10 +9,13 @@
 3.  Connect the LogiPi to the Max7219 cct using PMod 1 pins 3, 4 and 7.
 ![Max7219 to LogiPi](https://github.com/JasonMur/I2CMatrix/blob/master/7219cct2.png)
 
-4. Load the [I2CMatrix.xise](https://github.com/JasonMur/I2CMatrix/blob/master/I2CMatrix.xise) project into Xilinx ISE 14.7 and generate the I2CMatrix.bit programming file or alternatively just download the precompiled [I2CMatrix.bit](https://github.com/JasonMur/I2CMatrix/blob/master/I2CMatrix.bit) image and upload it to the LogiPi using the following command:
+4.  Be sure to enable the Raspberry Pi I2C Interface via the raspi-config file:
+![](https://github.com/JasonMur/I2CMatrix/blob/master/i2c-menu.png)
+
+5. Load the [I2CMatrix.xise](https://github.com/JasonMur/I2CMatrix/blob/master/I2CMatrix.xise) project into Xilinx ISE 14.7 and generate the I2CMatrix.bit programming file or alternatively just download the precompiled [I2CMatrix.bit](https://github.com/JasonMur/I2CMatrix/blob/master/I2CMatrix.bit) image and upload it to the LogiPi using the following command:
 
 _logi_loader I2CMatrix.bit_
 
-5. Run the [i2cMatrix.py](https://github.com/JasonMur/I2CMatrix/blob/master/i2cMatrix.py) script and enter your text of choice.  The text will scroll across the 8x8 LED matrix display.
+6. Run the [i2cMatrix.py](https://github.com/JasonMur/I2CMatrix/blob/master/i2cMatrix.py) script and enter your text of choice.  The text will scroll across the 8x8 LED matrix display.
 
 _python i2cMatrix.py_
