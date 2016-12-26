@@ -1,0 +1,25 @@
+Welcome to the I2CMatrix wiki!  
+
+This is my first project, designed to gain an understanding of the LogiPi FPGA development board designed for the raspberry Pi.  The LogiPi board 'piggy backs' on the Raspberry Pi, connecting directly to the Pi GPIO header.
+
+The project comprises 3 main parts as follows:
+
+1.  The circuit design for connecting the MAX7219 to the 8x8 LED Matrix and to the output pins of the LogiPi
+
+2.  The FPGA firmware, written in VHDL which converts the Raspberry Pi I2C Interface to the SPI compatible MAX7219 Interface.
+
+3.  The Python script that takes user input (text) and streams the ascii characters column by column to the Raspberry Pi I2C bus.
+
+The FPGA firmware was created in Xilinx ISE Project Navigator 14.7 which is free to use.  The firmware design receives data from the Raspberry Pi I2C Interface (SDA = GPIO2 & SCL = GPIO3) and converts this to the MAX7219 (8 digit LED display driver) SPI compatible interface.
+
+You can of course, send data direct from the Raspberry Pi to the MAX7219 using the Pi's native SPI interface, but as previously stated this project was designed to help gain an understanding of the LogiPi and run through a design flow using Xilinx ISE.
+
+Equipment / Environment
+
+Raspberry Pi 2 with [Raspbian](https://www.raspberrypi.org/downloads/) OS
+LogiPi [from Element 14](https://www.element14.com/community/docs/DOC-69210/l/fpga-development-board-for-the-raspberry-pi)
+FPGA IDE = [Project Navigator v14.7 (Linux 64 bit)](https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/design-tools.html)
+Python IDE = [Pycharm Community Edition 2016.2](https://www.jetbrains.com/pycharm/specials/pycharm/pycharm.html?&gclid=CKfZ6O-hktECFY5WDQodUXkMHA&gclsrc=aw.ds.ds&dclid=CKS39O-hktECFY0LDAodcYYOjQ)
+Logic Ananlyser = [Arduino Sump Compatible logic analyser](https://github.com/gillham/logic_analyzer)
+8x8 LED Matrix [from Adafruit](https://www.adafruit.com/products/455?gclid=CK2ZpsWkktECFZSIswod97YP4Q)
+MAX7219 
