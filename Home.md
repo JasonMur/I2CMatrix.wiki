@@ -17,9 +17,16 @@ You can of course, send data direct from the Raspberry Pi to the MAX7219 using t
 Equipment / Environment
 
 Raspberry Pi 2 with [Raspbian](https://www.raspberrypi.org/downloads/) OS
+
 LogiPi [from Element 14](https://www.element14.com/community/docs/DOC-69210/l/fpga-development-board-for-the-raspberry-pi)
+
 FPGA IDE = [Project Navigator v14.7 (Linux 64 bit)](https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/design-tools.html)
-Python IDE = [Pycharm Community Edition 2016.2](https://www.jetbrains.com/pycharm/specials/pycharm/pycharm.html?&gclid=CKfZ6O-hktECFY5WDQodUXkMHA&gclsrc=aw.ds.ds&dclid=CKS39O-hktECFY0LDAodcYYOjQ)
+
+Python IDE = [Pycharm Community Edition 2016.2](https://www.jetbrains.com/pycharm/specials/pycharm
+/pycharm.html?&gclid=CKfZ6O-hktECFY5WDQodUXkMHA&gclsrc=aw.ds.ds&dclid=CKS39O-hktECFY0LDAodcYYOjQ)
+
 Logic Ananlyser = [Arduino Sump Compatible logic analyser](https://github.com/gillham/logic_analyzer)
+
 8x8 LED Matrix [from Adafruit](https://www.adafruit.com/products/455?gclid=CK2ZpsWkktECFZSIswod97YP4Q)
-MAX7219 
+
+MAX7219 [IC](https://www.maximintegrated.com/en/datasheet/index.mvp/id/1339)
