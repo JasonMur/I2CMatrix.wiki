@@ -2,6 +2,8 @@
 
 This is my first project, designed to gain an understanding of the LogiPi FPGA development board designed for the raspberry Pi.  The LogiPi board 'piggy backs' on the Raspberry Pi, connecting directly to the Pi GPIO header.
 
+See the video demo [here](https://github.com/JasonMur/I2CMatrix/raw/master/I2CMatrix.webm)
+
 **The project comprises 3 main parts as follows:**
 
 1.  The circuit design for connecting the MAX7219 to the 8x8 LED Matrix and to the output pins of the LogiPi
