@@ -3,7 +3,7 @@
 1. Build the MAX7219 circuit using breadboard.
 ![MAX7219 cct](https://github.com/JasonMur/I2CMatrix/blob/master/7219cct.png)
 
-2.  Mount the LogiPi onto the Raspberry Pi GPIO.  If using a Raspberry Pi 2 or 3 make sure to insulate the Ethernet connector on the Raspberry Pi and there is a risk it may short out pins on the LogiPi. 
+2.  Mount the LogiPi onto the Raspberry Pi GPIO.  If using a Raspberry Pi 2 or 3 make sure to insulate the Ethernet connector on the Raspberry Pi as there is a risk that it may short out pins on the LogiPi. 
 ![LogiPi on Pi](https://github.com/JasonMur/I2CMatrix/blob/master/LogiPionPi.png)
 
 3.  Connect the LogiPi to the Max7219 cct using PMod 1 pins 3, 4 and 7.
