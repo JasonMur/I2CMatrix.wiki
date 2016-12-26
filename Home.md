@@ -4,7 +4,7 @@ This is my first project, designed to gain an understanding of the LogiPi FPGA d
 
 ![](https://github.com/JasonMur/I2CMatrix/blob/master/LogiPionPi.png)
 
-See the video demo [here](https://github.com/JasonMur/I2CMatrix/raw/master/I2CMatrix.webm)
+The project basically writes a stream of characters to an 8x8 LED matrix.  See the video demo [here](https://github.com/JasonMur/I2CMatrix/raw/master/I2CMatrix.webm)
 
 **The project comprises 3 main parts as follows:**
 
