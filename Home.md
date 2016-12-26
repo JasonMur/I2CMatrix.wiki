@@ -1,8 +1,8 @@
-Welcome to the I2CMatrix wiki!  
+**Welcome to the I2CMatrix wiki! ** 
 
 This is my first project, designed to gain an understanding of the LogiPi FPGA development board designed for the raspberry Pi.  The LogiPi board 'piggy backs' on the Raspberry Pi, connecting directly to the Pi GPIO header.
 
-The project comprises 3 main parts as follows:
+**The project comprises 3 main parts as follows:**
 
 1.  The circuit design for connecting the MAX7219 to the 8x8 LED Matrix and to the output pins of the LogiPi
 
@@ -14,7 +14,7 @@ The FPGA firmware was created in Xilinx ISE Project Navigator 14.7 which is free
 
 You can of course, send data direct from the Raspberry Pi to the MAX7219 using the Pi's native SPI interface, but as previously stated this project was designed to help gain an understanding of the LogiPi and run through a design flow using Xilinx ISE.
 
-Equipment / Environment
+**Equipment / Environment**
 
 Raspberry Pi 2 with [Raspbian](https://www.raspberrypi.org/downloads/) OS
 
