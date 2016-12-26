@@ -24,7 +24,7 @@
 
 _logi_loader I2CMatrix.bit_
 
-6. Run the [i2cMatrix.py](https://github.com/JasonMur/I2CMatrix/blob/master/i2cMatrix.py) script and enter your text of choice.  The text will scroll across the 8x8 LED matrix display.
+7. Run the [i2cMatrix.py](https://github.com/JasonMur/I2CMatrix/blob/master/i2cMatrix.py) script and enter your text of choice.  The text will scroll across the 8x8 LED matrix display.
 
 _python i2cMatrix.py_
 
