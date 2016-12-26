@@ -9,7 +9,7 @@
 3.  Connect the LogiPi to the Max7219 cct using PMod 1 pins 3, 4 and 7.
 ![Max7219 to LogiPi](https://github.com/JasonMur/I2CMatrix/blob/master/7219cct2.png)
 
-4. Create the [I2CMatrix.bit](https://github.com/JasonMur/I2CMatrix/blob/master/I2CMatrix.bit) file (alternatively just download the precompiled [I2CMatrix.bit])(https://github.com/JasonMur/I2CMatrix/blob/master/I2CMatrix.bit) file and upload it to the LogiPi using the following command:
+4. Load the [I2CMatrix.xise](https://github.com/JasonMur/I2CMatrix/blob/master/I2CMatrix.xise) project into Xilinx ISE 14.7 and generate the I2CMatrix.bit programming file or alternatively just download the precompiled [I2CMatrix.bit])(https://github.com/JasonMur/I2CMatrix/blob/master/I2CMatrix.bit) image and upload it to the LogiPi using the following command:
 
 _logi_loader I2CMatrix.bit_
 
