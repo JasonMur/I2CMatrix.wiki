@@ -3,10 +3,16 @@
 1. Build the MAX7219 circuit using breadboard.
 ![MAX7219 cct](https://github.com/JasonMur/I2CMatrix/blob/master/7219cct.png)
 
-2. Create the [I2CMatrix.bit](https://github.com/JasonMur/I2CMatrix/blob/master/I2CMatrix.bit) file and upload to the LogiPi using the following command:
+2.  Mount the LogiPi onto the Raspberry Pi GPIO.  If using a Raspberry Pi 2 or 3 make sure to insulate the Ethernet connector on the Raspberry Pi and there is a risk it may short out pins on the LogiPi. 
+![LogiPi on Pi](https://github.com/JasonMur/I2CMatrix/blob/master/LogiPionPi.png)
+
+3.  Connect the LogiPi to the Max7219 cct using PMod 1 pins 3, 4 and 7.
+![Max7219 to LogiPi](https://github.com/JasonMur/I2CMatrix/blob/master/7219cct2.png)
+
+4. Create the [I2CMatrix.bit](https://github.com/JasonMur/I2CMatrix/blob/master/I2CMatrix.bit) file (alternatively just download the precompiled [I2CMatrix.bit])(https://github.com/JasonMur/I2CMatrix/blob/master/I2CMatrix.bit) file and upload it to the LogiPi using the following command:
 
 _logi_loader I2CMatrix.bit_
 
-3. Run the [i2cMatrix.py](https://github.com/JasonMur/I2CMatrix/blob/master/i2cMatrix.py) script and enter your text of choice.  The text will scroll across the 8x8 LED matrix display.
+5. Run the [i2cMatrix.py](https://github.com/JasonMur/I2CMatrix/blob/master/i2cMatrix.py) script and enter your text of choice.  The text will scroll across the 8x8 LED matrix display.
 
 _python i2cMatrix.py_
