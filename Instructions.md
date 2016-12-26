@@ -16,7 +16,11 @@
 
 ![](https://github.com/JasonMur/I2CMatrix/blob/master/i2c-menu.png)
 
-5. Load the [I2CMatrix.xise](https://github.com/JasonMur/I2CMatrix/blob/master/I2CMatrix.xise) project into Xilinx ISE 14.7 and generate the I2CMatrix.bit programming file or alternatively just download the precompiled [I2CMatrix.bit](https://github.com/JasonMur/I2CMatrix/blob/master/I2CMatrix.bit) image and upload it to the LogiPi using the following command:
+5. Load the [I2CMatrix.xise](https://github.com/JasonMur/I2CMatrix/blob/master/I2CMatrix.xise) project into Xilinx ISE 14.7 and generate the I2CMatrix.bit programming file or alternatively just download the precompiled [I2CMatrix.bit](https://github.com/JasonMur/I2CMatrix/blob/master/I2CMatrix.bit) image.
+
+![](https://github.com/JasonMur/I2CMatrix/blob/master/Screenshot%20from%202016-12-26%2013-09-44.png)
+
+6. Upload the image to the LogiPi using the following command:
 
 _logi_loader I2CMatrix.bit_
 
